@@ -1,0 +1,38 @@
+# Virtual environments
+.venv/
+venv/
+
+# PyInstaller output
+build/
+dist/
+
+# Python caches and test/tool output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local score data
+high_score.json
+*.score.json
+
+# Temporary files and logs
+*.tmp
+*.temp
+*.swp
+*.bak
+*.log
+*~
+
+# Local-only source/recording files
+snake_backup.py
+snake.py
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
